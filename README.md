@@ -78,20 +78,14 @@ I'm driven by building scalable solutions, learning fast, and turning ideas into
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Automation**
+**Applied Technologies**
 
 ![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=flat-square)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=microsoftpowerautomate&logoColor=white)
 ![SharePoint](https://img.shields.io/badge/SharePoint-007A78?style=flat-square)
-
-**Applied AI & Computer Vision**
-
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-E65100?style=flat-square&logo=tensorflow&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-00796B?style=flat-square)
 ![Gemma](https://img.shields.io/badge/Gemma-5145A3?style=flat-square)
-
-**IoT & Augmented Reality**
-
 ![ESP32](https://img.shields.io/badge/ESP32-C62828?style=flat-square&logo=espressif&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-292929?style=flat-square&logo=unity&logoColor=white)
