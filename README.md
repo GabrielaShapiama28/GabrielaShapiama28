@@ -1,13 +1,22 @@
-# Gabriela Shapiama
+<div align="center">
 
-**Software Engineer · Full-stack & DevOps**<br>
-UPC · Lima, Peru
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6758aa&height=240&section=header&text=Gabriela%20Shapiama%20Rivera&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%40%20UPC%20·%20Lima,%20Perú&descSize=16&descAlignY=53&descColor=DDD6FE" width="100%" />
 
-[Featured projects](#featured-projects) · [Español](./README_ES.md)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Mono&size=16&pause=1000&color=6758aa&center=true&vCenter=true&width=600&lines=Software+Engineer+(Full-Stack+%26+DevOps);Clean+Architecture+%26+DDD;Competitive+programmer+%26+lifelong+learner;AI+%7C+Networks+enthusiast;Building+impactful+solutions+with+purpose+%F0%9F%92%9C)](https://git.io/typing-svg)
+
+<br/>
+
+<div align="center">
+
+[![EN](https://img.shields.io/badge/EN-6758aa?style=flat-square&logoColor=white)](./README.md)&nbsp;[![ES](https://img.shields.io/badge/ES-444444?style=flat-square&logoColor=white)](./README_ES.md)
+
+</div>
+
+</div>
 
 ---
 
-### About me
+### 🔮 About me
 
 Software Engineer passionate about building products with real impact. I focus on full-stack development, from backend architecture to user-facing applications.
 
@@ -67,27 +76,23 @@ I'm driven by building scalable solutions, learning fast, and turning ideas into
 
 ---
 
-<a name="featured-projects"></a>
+## Featured projects
 
-### 🚀 Featured projects
- 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <h3>🤟 IncluTalk</h3>
-      <img src="assets/inclutalk_mvp.png" width="100%" alt="IncluTalk MVP interface"/>
-      <br/><br/>
-      <a href="https://github.com/orgs/inclutalk/repositories"><img src="https://img.shields.io/badge/Repos-6C3FC5?style=for-the-badge&logo=github&logoColor=white" alt="IncluTalk organization repositories" /></a>
-      <a href="https://youtu.be/DSUNWwCjmoo?si=PWHshLCcuGz0aU1C"><img src="https://img.shields.io/badge/▶_Demo_Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="IncluTalk demo video" /></a>
-      <a href="https://inclutalk.github.io/landing-page/"><img src="https://img.shields.io/badge/🌐_Landing-6758aa?style=for-the-badge&logoColor=6758aa" alt="IncluTalk website" /></a>
-      <br/><br/>
-      Accessible customer service platform that recognizes <b>Peruvian Sign Language</b> in real time and uses Gemma to turn recognized signs into fluent Spanish.
-      <br/><br/>
+    <td align="left" valign="top" width="50%">
+      <h3>IncluTalk</h3>
+      <p><img src="assets/inclutalk_mvp.png" width="100%" alt="IncluTalk MVP interface"/></p>
+      <p>Accessible customer service platform that recognizes <b>Peruvian Sign Language</b> in real time and uses Gemma to turn recognized signs into fluent Spanish.</p>
+      <p>
+        <a href="https://github.com/orgs/inclutalk/repositories"><img src="https://img.shields.io/badge/Repos-494066?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Repos" /></a>
+        <a href="https://youtu.be/DSUNWwCjmoo?si=PWHshLCcuGz0aU1C"><img src="https://img.shields.io/badge/Watch_demo-554054?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Watch demo" /></a>
+        <a href="https://inclutalk.github.io/landing-page/"><img src="https://img.shields.io/badge/Website-41445C?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIj48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNi4zIi8%2BPGVsbGlwc2UgY3g9IjgiIGN5PSI4IiByeD0iMi44IiByeT0iNi4zIi8%2BPHBhdGggZD0iTTIgOGgxMiIvPjwvc3ZnPg%3D%3D" alt="Website" /></a>
+      </p>
       <details>
         <summary><b>My contribution</b> · Full-stack MVP</summary>
         <p>I proposed the initial concept. As CTO, I designed and built the full-stack MVP and trained the sign recognition model using recordings I helped collect and label.</p>
       </details>
-      <br/>
       <details>
         <summary><b>How it works</b> · From signs to fluent Spanish</summary>
         <div align="left">
@@ -99,24 +104,22 @@ I'm driven by building scalable solutions, learning fast, and turning ideas into
         </div>
       </details>
       <br/>
-      <code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>TensorFlow</code> <code>MediaPipe</code> <code>Gemma</code>
+      <p><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>TensorFlow</code> <code>MediaPipe</code> <code>Gemma</code></p>
     </td>
-    <td align="center" width="50%">
-      <h3>🏪 ReStock</h3>
-      <img src="assets/restock.jpg" width="100%" alt="Supplies Keeper smart scale, internal circuitry, live weight reading, and the ReStock web dashboard"/>
-      <br/><br/>
-      <a href="https://github.com/orgs/desarrollo-de-soluciones-iot-17757/repositories"><img src="https://img.shields.io/badge/Repos-6C3FC5?style=for-the-badge&logo=github&logoColor=white" alt="ReStock organization repositories" /></a>
-      <a href="https://youtu.be/QVXA2PC6Jyo?si=eHIQMnasCweyo31F"><img src="https://img.shields.io/badge/▶_Demo_Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="ReStock demo video" /></a>
-      <a href="https://restock-landing-page-eta.vercel.app/"><img src="https://img.shields.io/badge/🌐_Landing-6758aa?style=for-the-badge&logoColor=6758aa" alt="ReStock website" /></a>
-      <br/><br/>
-      <b>IoT inventory system</b> for restaurants and retailers. A smart scale sends stock weight, temperature, and humidity readings to web and mobile dashboards in real time.
-      <br/><br/>
+    <td align="left" valign="top" width="50%">
+      <h3>ReStock</h3>
+      <p><img src="assets/restock.jpg" width="100%" alt="Supplies Keeper smart scale, internal circuitry, live weight reading, and the ReStock web dashboard"/></p>
+      <p><b>IoT inventory system</b> for restaurants and retailers. A smart scale sends stock weight, temperature, and humidity readings to web and mobile dashboards in real time.</p>
+      <p>
+        <a href="https://github.com/orgs/desarrollo-de-soluciones-iot-17757/repositories"><img src="https://img.shields.io/badge/Repos-494066?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Repos" /></a>
+        <a href="https://youtu.be/QVXA2PC6Jyo?si=eHIQMnasCweyo31F"><img src="https://img.shields.io/badge/Watch_demo-554054?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Watch demo" /></a>
+        <a href="https://restock-landing-page-eta.vercel.app/"><img src="https://img.shields.io/badge/Website-41445C?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIj48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNi4zIi8%2BPGVsbGlwc2UgY3g9IjgiIGN5PSI4IiByeD0iMi44IiByeT0iNi4zIi8%2BPHBhdGggZD0iTTIgOGgxMiIvPjwvc3ZnPg%3D%3D" alt="Website" /></a>
+      </p>
       <details>
         <summary><b>My contribution</b> · IoT device and full-stack development</summary>
         <p>I led the team, planned the final sprint, and coordinated testing and deployment. I was responsible for the Supplies Keeper smart scale, from assembling the ESP32 prototype and integrating its sensors to writing the firmware and connecting it to the platform.</p>
         <p>I also contributed to the web frontend and mobile app, worked on the database and core Spring Boot API endpoints, and helped design synchronization between the edge service and the cloud.</p>
       </details>
-      <br/>
       <details>
         <summary><b>How it works</b> · From the scale to stock alerts</summary>
         <div align="left">
@@ -128,26 +131,24 @@ I'm driven by building scalable solutions, learning fast, and turning ideas into
         </div>
       </details>
       <br/>
-      <code>Angular</code> <code>Spring Boot</code> <code>Flutter</code> <code>ESP32</code> <code>MQTT</code>
+      <p><code>Angular</code> <code>Spring Boot</code> <code>Flutter</code> <code>ESP32</code> <code>MQTT</code></p>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <h3>🧭 Rumbo</h3>
-      <img src="assets/rumbo.jpg" width="100%" alt="Rumbo augmented reality navigation on a phone and the BLE beacon management dashboard"/>
-      <br/><br/>
-      <a href="https://github.com/orgs/arquitecturas-software-emergentes-9061/repositories"><img src="https://img.shields.io/badge/Repos-6C3FC5?style=for-the-badge&logo=github&logoColor=white" alt="Rumbo organization repositories" /></a>
-      <a href="https://youtu.be/NCcmgcXqM78?si=HeJhxxKCpvygvTPo"><img src="https://img.shields.io/badge/▶_Demo_Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Rumbo demo video" /></a>
-      <a href="https://rumbo-ar-landing-page.onrender.com/"><img src="https://img.shields.io/badge/🌐_Landing-6758aa?style=for-the-badge&logoColor=6758aa" alt="Rumbo website" /></a>
-      <br/><br/>
-      <b>Indoor navigation app for clinics</b> that uses Bluetooth Low Energy beacons to locate patients and guide them to their destination with a 2D map or augmented reality.
-      <br/><br/>
+    <td align="left" valign="top" width="50%">
+      <h3>Rumbo</h3>
+      <p><img src="assets/rumbo.jpg" width="100%" alt="Rumbo augmented reality navigation on a phone and the BLE beacon management dashboard"/></p>
+      <p><b>Indoor navigation app for clinics</b> that uses Bluetooth Low Energy beacons to locate patients and guide them to their destination with a 2D map or augmented reality.</p>
+      <p>
+        <a href="https://github.com/orgs/arquitecturas-software-emergentes-9061/repositories"><img src="https://img.shields.io/badge/Repos-494066?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Repos" /></a>
+        <a href="https://youtu.be/NCcmgcXqM78?si=HeJhxxKCpvygvTPo"><img src="https://img.shields.io/badge/Watch_demo-554054?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Watch demo" /></a>
+        <a href="https://rumbo-ar-landing-page.onrender.com/"><img src="https://img.shields.io/badge/Website-41445C?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIj48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNi4zIi8%2BPGVsbGlwc2UgY3g9IjgiIGN5PSI4IiByeD0iMi44IiByeT0iNi4zIi8%2BPHBhdGggZD0iTTIgOGgxMiIvPjwvc3ZnPg%3D%3D" alt="Website" /></a>
+      </p>
       <details>
         <summary><b>My contribution</b> · Full-stack development and Unity AR</summary>
-        <p>I led the team, conducted requirements interviews, and contributed across the stack. I worked on the backend planning and navigation models, the web map editor, and BLE diagnostics in the mobile app.</p>
+        <p>I led the team and contributed across the stack. I worked on the backend planning and navigation models, the web map editor, and BLE diagnostics in the mobile app.</p>
         <p>I also integrated Unity AR guidance into the app, simulated BLE beacons to test positioning, and automated Android build distribution with Firebase App Distribution.</p>
       </details>
-      <br/>
       <details>
         <summary><b>How it works</b> · Indoor positioning and route guidance</summary>
         <div align="left">
@@ -159,21 +160,19 @@ I'm driven by building scalable solutions, learning fast, and turning ideas into
         </div>
       </details>
       <br/>
-      <code>Flutter</code> <code>Unity</code> <code>AR Foundation</code> <code>BLE</code> <code>Angular</code> <code>Spring Boot</code>
+      <p><code>Flutter</code> <code>Unity</code> <code>AR Foundation</code> <code>BLE</code> <code>Angular</code> <code>Spring Boot</code></p>
     </td>
-    <td align="center" width="50%">
-      <h3>🎵 BeatNet</h3>
-      <img src="assets/beatnet.jpg" width="100%" alt="BeatNet song list, recommendations, and generated playlist"/>
-      <br/><br/>
-      <a href="https://github.com/jahazielgg/beatnet"><img src="https://img.shields.io/badge/Code-6C3FC5?style=for-the-badge&logo=github&logoColor=white" alt="BeatNet team repository" /></a>
-      <br/><br/>
-      Music discovery app that uses a <b>weighted song-similarity graph</b> to recommend tracks and generate playlists.
-      <br/><br/>
+    <td align="left" valign="top" width="50%">
+      <h3>BeatNet</h3>
+      <p><img src="assets/beatnet.jpg" width="100%" alt="BeatNet song list, recommendations, and generated playlist"/></p>
+      <p>Music discovery app that uses a <b>weighted song-similarity graph</b> to recommend tracks and generate playlists.</p>
+      <p>
+        <a href="https://github.com/jahazielgg/beatnet"><img src="https://img.shields.io/badge/Code-494066?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code" /></a>
+      </p>
       <details>
         <summary><b>My contribution</b> · Recommendation API</summary>
         <p>I led the team and proposed using a song-similarity graph for music discovery. I worked on the FastAPI backend for track recommendations and playlist generation.</p>
       </details>
-      <br/>
       <details>
         <summary><b>How it works</b> · Music discovery with graphs</summary>
         <div align="left">
@@ -185,7 +184,7 @@ I'm driven by building scalable solutions, learning fast, and turning ideas into
         </div>
       </details>
       <br/>
-      <code>Flutter</code> <code>Python</code> <code>FastAPI</code> <code>Graphviz</code>
+      <p><code>Flutter</code> <code>Python</code> <code>FastAPI</code> <code>Graphviz</code></p>
     </td>
   </tr>
 </table>
