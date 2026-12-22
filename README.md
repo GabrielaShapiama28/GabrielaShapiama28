@@ -206,22 +206,22 @@ I'm driven by building scalable solutions, learning fast, and turning ideas into
 ### 🔗 Let's connect
  
 <div align="center">
- 
-<br/>
- 
-[![Portfolio](https://img.shields.io/badge/🌸_Portfolio-8982d2?style=for-the-badge&logoColor=9c9bde)](#)
-&nbsp;
-[![CV](https://img.shields.io/badge/📄_Download_my_CV-6758aa?style=for-the-badge&logoColor=6758aa)](#)
- 
-<br/>
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriela-nicole-shapiama-rivera-593756302)
-&nbsp;
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielashapiama285@gmail.com)
-&nbsp;
-[![Location](https://img.shields.io/badge/📍_Lima,_Perú-C084FC?style=for-the-badge&logoColor=white)](#)
- 
-<p><em>✦ always learning · always building ✦</em></p>
+
+<p>
+  <a href="#"><img src="https://img.shields.io/badge/🌸_Portfolio-8982d2?style=for-the-badge&amp;logoColor=9c9bde" alt="Portfolio" /></a>
+  &emsp;
+  <a href="#"><img src="https://img.shields.io/badge/📄_Download_my_CV-6758aa?style=for-the-badge&amp;logoColor=6758aa" alt="CV" /></a>
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/gabriela-nicole-shapiama-rivera-593756302"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  &emsp;
+  <a href="mailto:gabrielashapiama285@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  &emsp;
+  <a href="#"><img src="https://img.shields.io/badge/📍_Lima,_Perú-C084FC?style=for-the-badge&amp;logoColor=white" alt="Location" /></a>
+</p>
+
+<p><br/><em>✦ always learning · always building ✦</em></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6758aa&height=120&section=footer&fontColor=ffffff" width="100%" alt="" />
 
