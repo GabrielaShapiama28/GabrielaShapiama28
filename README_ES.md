@@ -102,9 +102,9 @@ Me impulsa construir soluciones escalables, aprender rápido y convertir ideas e
       <p><img src="assets/inclutalk_mvp.png" width="100%" alt="Interfaz del MVP de IncluTalk"/></p>
       <p>Plataforma de atención inclusiva que reconoce la <b>Lengua de Señas Peruana</b> en tiempo real y usa Gemma para convertir las señas reconocidas en español fluido.</p>
       <p>
-        <a href="https://github.com/orgs/inclutalk/repositories"><img src="https://img.shields.io/badge/Repos-494066?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Repos" /></a>
-        <a href="https://youtu.be/DSUNWwCjmoo?si=PWHshLCcuGz0aU1C"><img src="https://img.shields.io/badge/Ver_demo-554054?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Ver demo" /></a>
-        <a href="https://inclutalk.github.io/landing-page/"><img src="https://img.shields.io/badge/Sitio_web-41445C?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIj48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNi4zIi8%2BPGVsbGlwc2UgY3g9IjgiIGN5PSI4IiByeD0iMi44IiByeT0iNi4zIi8%2BPHBhdGggZD0iTTIgOGgxMiIvPjwvc3ZnPg%3D%3D" alt="Sitio web" /></a>
+        <a href="https://github.com/orgs/inclutalk/repositories"><img src="https://img.shields.io/badge/Repos-5B4A81?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Repos" /></a>
+        <a href="https://youtu.be/DSUNWwCjmoo?si=PWHshLCcuGz0aU1C"><img src="https://img.shields.io/badge/Ver_demo-704862?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Ver demo" /></a>
+        <a href="https://inclutalk.github.io/landing-page/"><img src="https://img.shields.io/badge/Sitio_web-4D557C?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIj48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNi4zIi8%2BPGVsbGlwc2UgY3g9IjgiIGN5PSI4IiByeD0iMi44IiByeT0iNi4zIi8%2BPHBhdGggZD0iTTIgOGgxMiIvPjwvc3ZnPg%3D%3D" alt="Sitio web" /></a>
       </p>
       <details>
         <summary><b>Mi aporte</b> · MVP full stack</summary>
@@ -128,9 +128,9 @@ Me impulsa construir soluciones escalables, aprender rápido y convertir ideas e
       <p><img src="assets/restock.jpg" width="100%" alt="Balanza Supplies Keeper, circuito interno, lectura de peso en pantalla y panel web de ReStock"/></p>
       <p><b>Sistema IoT de inventario</b> para restaurantes y comercios. Una balanza inteligente envía lecturas de peso, temperatura y humedad a los paneles web y móvil en tiempo real.</p>
       <p>
-        <a href="https://github.com/orgs/desarrollo-de-soluciones-iot-17757/repositories"><img src="https://img.shields.io/badge/Repos-494066?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Repos" /></a>
-        <a href="https://youtu.be/QVXA2PC6Jyo?si=eHIQMnasCweyo31F"><img src="https://img.shields.io/badge/Ver_demo-554054?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Ver demo" /></a>
-        <a href="https://restock-landing-page-eta.vercel.app/"><img src="https://img.shields.io/badge/Sitio_web-41445C?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIj48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNi4zIi8%2BPGVsbGlwc2UgY3g9IjgiIGN5PSI4IiByeD0iMi44IiByeT0iNi4zIi8%2BPHBhdGggZD0iTTIgOGgxMiIvPjwvc3ZnPg%3D%3D" alt="Sitio web" /></a>
+        <a href="https://github.com/orgs/desarrollo-de-soluciones-iot-17757/repositories"><img src="https://img.shields.io/badge/Repos-5B4A81?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Repos" /></a>
+        <a href="https://youtu.be/QVXA2PC6Jyo?si=eHIQMnasCweyo31F"><img src="https://img.shields.io/badge/Ver_demo-704862?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Ver demo" /></a>
+        <a href="https://restock-landing-page-eta.vercel.app/"><img src="https://img.shields.io/badge/Sitio_web-4D557C?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIj48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNi4zIi8%2BPGVsbGlwc2UgY3g9IjgiIGN5PSI4IiByeD0iMi44IiByeT0iNi4zIi8%2BPHBhdGggZD0iTTIgOGgxMiIvPjwvc3ZnPg%3D%3D" alt="Sitio web" /></a>
       </p>
       <details>
         <summary><b>Mi aporte</b> · Dispositivo IoT y desarrollo full stack</summary>
@@ -157,9 +157,9 @@ Me impulsa construir soluciones escalables, aprender rápido y convertir ideas e
       <p><img src="assets/rumbo.jpg" width="100%" alt="Guiado en realidad aumentada en la app de Rumbo y panel de gestión de balizas BLE"/></p>
       <p><b>App de navegación interior para clínicas</b> que usa balizas Bluetooth de bajo consumo (BLE) para ubicar a los pacientes y guiarlos a su destino con un mapa 2D o realidad aumentada.</p>
       <p>
-        <a href="https://github.com/orgs/arquitecturas-software-emergentes-9061/repositories"><img src="https://img.shields.io/badge/Repos-494066?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Repos" /></a>
-        <a href="https://youtu.be/NCcmgcXqM78?si=HeJhxxKCpvygvTPo"><img src="https://img.shields.io/badge/Ver_demo-554054?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Ver demo" /></a>
-        <a href="https://rumbo-ar-landing-page.onrender.com/"><img src="https://img.shields.io/badge/Sitio_web-41445C?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIj48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNi4zIi8%2BPGVsbGlwc2UgY3g9IjgiIGN5PSI4IiByeD0iMi44IiByeT0iNi4zIi8%2BPHBhdGggZD0iTTIgOGgxMiIvPjwvc3ZnPg%3D%3D" alt="Sitio web" /></a>
+        <a href="https://github.com/orgs/arquitecturas-software-emergentes-9061/repositories"><img src="https://img.shields.io/badge/Repos-5B4A81?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Repos" /></a>
+        <a href="https://youtu.be/NCcmgcXqM78?si=HeJhxxKCpvygvTPo"><img src="https://img.shields.io/badge/Ver_demo-704862?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Ver demo" /></a>
+        <a href="https://rumbo-ar-landing-page.onrender.com/"><img src="https://img.shields.io/badge/Sitio_web-4D557C?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS4yIj48Y2lyY2xlIGN4PSI4IiBjeT0iOCIgcj0iNi4zIi8%2BPGVsbGlwc2UgY3g9IjgiIGN5PSI4IiByeD0iMi44IiByeT0iNi4zIi8%2BPHBhdGggZD0iTTIgOGgxMiIvPjwvc3ZnPg%3D%3D" alt="Sitio web" /></a>
       </p>
       <details>
         <summary><b>Mi aporte</b> · Desarrollo full stack y Unity AR</summary>
@@ -184,7 +184,7 @@ Me impulsa construir soluciones escalables, aprender rápido y convertir ideas e
       <p><img src="assets/beatnet.jpg" width="100%" alt="Lista de canciones, recomendaciones y playlist generada en BeatNet"/></p>
       <p>App de descubrimiento musical que usa un <b>grafo ponderado de similitud entre canciones</b> para recomendar temas y generar listas de reproducción.</p>
       <p>
-        <a href="https://github.com/jahazielgg/beatnet"><img src="https://img.shields.io/badge/C%C3%B3digo-494066?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Código" /></a>
+        <a href="https://github.com/jahazielgg/beatnet"><img src="https://img.shields.io/badge/C%C3%B3digo-5B4A81?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Código" /></a>
       </p>
       <details>
         <summary><b>Mi aporte</b> · API de recomendaciones</summary>
